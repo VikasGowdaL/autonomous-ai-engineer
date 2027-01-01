@@ -24,10 +24,10 @@ Set the API key in the terminal. Do not commit it:
 export GEMINI_API_KEY="YOUR_GEMINI_API_KEY"
 ```
 
-Optional model override:
+The default model is `gemini-3.5-flash-lite`. You can override it if needed:
 
 ```bash
-export GEMINI_MODEL="gemini-3.5-flash"
+export GEMINI_MODEL="gemini-3.5-flash-lite"
 ```
 
 ### 2. Prepare the agent workspace
@@ -65,6 +65,15 @@ brew install maven
 ```
 
 Then close and reopen the VS Code terminal and verify with `mvn -version`.
+
+## Run with Docker Compose
+Set `GEMINI_API_KEY` in your environment, then run:
+
+```bash
+docker compose up --build
+```
+
+The backend is exposed on port 8080 and the frontend on port 3000.
 
 ## API
 - `POST /api/agent/tasks` with JSON `{"requirement":"Inspect this repository"}`
