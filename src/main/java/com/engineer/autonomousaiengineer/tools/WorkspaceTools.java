@@ -59,7 +59,7 @@ public class WorkspaceTools {
                 root.relativize(target).toString().replace('\\', '/'), content,
                 reason == null ? "No reason supplied" : reason, Files.exists(target));
             proposals.put(id, proposal);
-            return "Proposal staged for human approval. ID: " + id + "; path: " + proposal.path()
+            return "Proposal staged for human approval. Proposal ID: " + id + "; path: " + proposal.path()
                 + ". The file has NOT been changed.";
         } catch (Exception e) { return "Unable to stage proposal: " + safeMessage(e); }
     }
