@@ -1,0 +1,11 @@
+HELP.md
+target/
+frontend/node_modules/
+frontend/dist/
+workspace/
+.env
+*.log
+.idea/
+*.iml
+.DS_Store
+.mvn/wrapper/maven-wrapper.jar
